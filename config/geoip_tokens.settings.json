@@ -2,10 +2,8 @@
     "_config_name": "geoip_tokens.settings",
     "cache_days": "30",
     "providers": {
-        "ipapi.co": "ipapi.co",
-        "reallyfreegeoip.org": "reallyfreegeoip.org",
         "get.geojs.io": "get.geojs.io",
-        "geoip.cdnservice.eu": "geoip.cdnservice.eu",
-        "ipwhois.io": "ipwhois.io"
+        "ipwhois.io": "ipwhois.io",
+        "country.is": "country.is"
     }
 }

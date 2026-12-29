@@ -103,11 +103,9 @@ Created for Backdrop CMS by Indigoxela
 
 External services in use:
 
-- https://ipapi.co/
-- https://reallyfreegeoip.org/
 - https://www.geojs.io/
-- https://geoip.cdnservice.eu/
 - https://ipwhois.io/
+- https://country.is/
 
 
 ## License

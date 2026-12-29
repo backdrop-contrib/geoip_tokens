@@ -138,3 +138,27 @@ function geoip_tokens_update_1002() {
   $config->set('providers', $current_providers);
   $config->save();
 }
+
+/**
+ * Replace closed down or broken services.
+ */
+function geoip_tokens_update_1003() {
+  $old = array(
+    'ipapi.co',
+    'reallyfreegeoip.org',
+    'geoip.cdnservice.eu',
+  );
+  $new = array(
+    'country.is',
+  );
+  $config = config('geoip_tokens.settings');
+  $current_providers = $config->get('providers');
+  foreach ($old as $provider) {
+    unset($current_providers[$provider]);
+  }
+  foreach ($new as $provider) {
+    $current_providers[$provider] = $provider;
+  }
+  $config->set('providers', $current_providers);
+  $config->save();
+}

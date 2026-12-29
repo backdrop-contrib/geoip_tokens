@@ -293,24 +293,6 @@ function _geoip_tokens_get_default_values($ip, $provider_name) {
  */
 function geoip_tokens_providers() {
   $providers = array(
-    'ipapi.co' => array(
-      'urlpattern' => 'https://ipapi.co/__IP__/json/',
-      'field_names' => array(
-        'country_code' => 'country_code',
-        'latitude' => 'latitude',
-        'longitude' => 'longitude',
-        'timezone' => 'timezone',
-      ),
-    ),
-    'reallyfreegeoip.org' => array(
-      'urlpattern' => 'https://reallyfreegeoip.org/json/__IP__',
-      'field_names' => array(
-        'country_code' => 'country_code',
-        'latitude' => 'latitude',
-        'longitude' => 'longitude',
-        'timezone' => 'time_zone',
-      ),
-    ),
     'get.geojs.io' => array(
       'urlpattern' => 'https://get.geojs.io/v1/ip/geo/__IP__.json',
       'field_names' => array(
@@ -320,15 +302,6 @@ function geoip_tokens_providers() {
         'timezone' => 'timezone',
       ),
     ),
-    'geoip.cdnservice.eu' => array(
-      'urlpattern' => 'https://geoip.cdnservice.eu/api/__IP__',
-      'field_names' => array(
-        'country_code' => 'code',
-        'latitude' => 'latitude',
-        'longitude' => 'longitude',
-        'timezone' => 'time_zone',
-      ),
-    ),
     'ipwhois.io' => array(
       'urlpattern' => 'https://ipwho.is/__IP__?fields=country_code,latitude,longitude,timezone.id',
       'field_names' => array(
@@ -336,6 +309,15 @@ function geoip_tokens_providers() {
         'latitude' => 'latitude',
         'longitude' => 'longitude',
         'timezone' => 'id',
+      ),
+    ),
+    'country.is' => array(
+      'urlpattern' => 'https://api.country.is/__IP__?fields=location',
+      'field_names' => array(
+        'country_code' => 'country',
+        'latitude' => 'latitude',
+        'longitude' => 'longitude',
+        'timezone' => 'time_zone',
       ),
     ),
   );
